@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freeaigenerator-onrender.onrender.com/sitemap.xml
